@@ -3,7 +3,9 @@
 A Retrieval-Augmented Generation (RAG) application that allows users to upload PDF documents and ask questions using natural language.
 
 The application retrieves relevant document chunks using semantic search and generates context-grounded answers using a cloud-based Large Language Model.
+## Application Demo
 
+![RAG PDF Chatbot Demo](demo.png)
 ## Features
 
 - Dynamic PDF upload and text extraction
