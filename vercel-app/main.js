@@ -256,13 +256,13 @@ askBtn.addEventListener("click", async () => {
 
             content.textContent = result.text;
 
-            source.append(heading, score, content);
+            source.append(heading, content);
 
             sourcesDisplay.appendChild(source);
         });
 
         sourcesSection.hidden = false;
-        sourcesSection.open = true;
+        sourcesSection.open = false;
 
         await generateAnswer(question, results);
 
