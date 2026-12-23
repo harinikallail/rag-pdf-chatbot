@@ -1,4 +1,27 @@
 # 📚 RAG PDF Chatbot
+## 🚀 Live Demo
+
+**[Try the RAG PDF Chatbot](https://rag-pdf-chatbot-sigma.vercel.app)**
+
+An AI-powered Retrieval-Augmented Generation (RAG) application that allows users to upload PDFs and ask questions about their contents.
+
+### Cloud Deployment Features
+
+- Browser-based PDF extraction and text chunking
+- Semantic search using 384-dimensional embeddings
+- Context-aware answer generation using Groq
+- Page references and retrieved source passages
+- Markdown-formatted responses
+- Password-protected API
+- Rate limiting — 10 requests per minute per IP
+- Serverless deployment on Vercel
+
+### Implementation Versions
+
+- [Python + Streamlit](https://github.com/harinikallail/rag-pdf-chatbot/tree/main)
+- [JavaScript + Vercel](https://github.com/harinikallail/rag-pdf-chatbot/tree/vercel-deployment)
+
+**Note:** The live demo requires an access password. Contact me for demo access.
 
 A Retrieval-Augmented Generation (RAG) application that allows users to upload PDF documents and ask questions using natural language.
 
