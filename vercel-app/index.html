@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Chat with your PDF</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>📚 Chat with your PDF</h1>
+            <p>Your personal AI document assistant</p>
+            <small>Powered by Transformers.js and Groq</small>
+        </header>
+
+        <div class="notice">
+            Relevant document excerpts and your question
+            are sent to Groq. Avoid confidential documents.
+        </div>
+
+        <section class="upload-box">
+            <h2>Upload your PDF</h2>
+            <input type="file" id="pdfFile"
+                   accept=".pdf,application/pdf">
+            <p id="status" role="status">
+                Upload a PDF to get started.
+            </p>
+        </section>
+
+        <section class="stats">
+            <div class="stat">
+                <span>Pages</span>
+                <strong id="pages">—</strong>
+            </div>
+            <div class="stat">
+                <span>Chunks</span>
+                <strong id="chunks">—</strong>
+            </div>
+            <div class="stat">
+                <span>Dimensions</span>
+                <strong id="dimensions">—</strong>
+            </div>
+        </section>
+
+        <section class="question-box">
+            <label for="question">
+                Ask a question about your PDF
+            </label>
+            <input type="text" id="question"
+                   placeholder="What is this document about?">
+            <button id="askBtn" disabled>
+                Get Answer
+            </button>
+        </section>
+
+        <section id="accessSection">
+            <label for="accessPassword">
+                Access password
+            </label>
+            <input
+                type="password"
+                id="accessPassword"
+                placeholder="Enter your access password"
+                autocomplete="off"
+                maxlength="128"
+            />
+            <p class="access-note">
+                An access password is required to generate AI answers.
+            </p>
+        </section>
+
+        <section id="answerSection" hidden>
+            <h2>Answer</h2>
+            <div id="answer"></div>
+        </section>
+
+        <details id="sourcesSection" hidden>
+            <summary>View retrieved sources</summary>
+            <div id="sources"></div>
+        </details>
+
+        <footer>
+            Built by Harini | RAG PDF Chatbot
+        </footer>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

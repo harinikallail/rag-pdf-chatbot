@@ -1,0 +1,294 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 24px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p,
+header small {
+    color: #94a3b8;
+}
+
+.notice {
+    background: #172554;
+    color: #bfdbfe;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.upload-box {
+    border: 2px dashed #475569;
+    border-radius: 14px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+input[type="file"] {
+    max-width: 100%;
+    color: #cbd5e1;
+}
+
+#status {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.stat {
+    background: #1e293b;
+    padding: 20px 8px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stat span {
+    display: block;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.stat strong {
+    font-size: 26px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    background: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#answerSection,
+#sourcesSection {
+    background: #1e293b;
+    padding: 20px;
+    margin-top: 24px;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+
+#answer,
+#sources {
+    white-space: pre-wrap;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    border-top: 1px solid #334155;
+    margin-top: 32px;
+    padding-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 10px auto;
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .stat strong {
+        font-size: 22px;
+    }
+}
+
+/* Markdown answer formatting */
+
+#answer h1,
+#answer h2,
+#answer h3 {
+    margin: 20px 0 12px;
+    color: #f8fafc;
+}
+
+#answer p {
+    margin: 12px 0;
+    line-height: 1.8;
+}
+
+#answer table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+#answer th,
+#answer td {
+    border: 1px solid #475569;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+#answer th {
+    background: #334155;
+    color: #f8fafc;
+}
+
+#answer tr:nth-child(even) {
+    background: #263449;
+}
+
+#answer ul,
+#answer ol {
+    padding-left: 24px;
+    margin: 12px 0;
+}
+
+#answer li {
+    margin: 8px 0;
+}
+
+#answer strong {
+    color: #93c5fd;
+}
+
+#answer {
+    overflow-x: auto;
+    overflow-wrap: anywhere;
+}
+
+
+/* Improve table readability */
+
+#answer {
+    white-space: normal;
+    overflow-wrap: break-word;
+    overflow-x: auto;
+}
+
+#answer table {
+    min-width: 720px;
+    table-layout: auto;
+}
+
+#answer th,
+#answer td {
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+#answer th:first-child,
+#answer td:first-child {
+    min-width: 120px;
+}
+
+#answer th:last-child,
+#answer td:last-child {
+    min-width: 65px;
+}
+
+#answer code {
+    overflow-wrap: anywhere;
+}
+
+
+/* Access password styling */
+
+#accessSection {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+#accessSection label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #f8fafc;
+}
+
+#accessPassword {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    background: #0f172a;
+    color: #f8fafc;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#accessPassword:focus {
+    outline: 2px solid #3b82f6;
+    border-color: #3b82f6;
+}
+
+.access-note {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
